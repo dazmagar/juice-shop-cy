@@ -1,0 +1,9 @@
+node_modules/
+cypress/videos/
+cypress/screenshots/
+reports/
+.DS_Store
+Thumbs.db
+*.log
+package-lock.json
+yarn.lock

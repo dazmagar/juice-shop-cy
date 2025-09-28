@@ -1,0 +1,30 @@
+{
+    "name": "juice-shop-cy",
+    "version": "1.0.0",
+    "license": "ISC",
+    "devDependencies": {
+        "cypress": "^15.1.0",
+        "typescript": "^5.7.0",
+        "@types/node": "^22.10.0",
+        "dotenv": "^16.5.0",
+        "cross-env": "^7.0.3",
+        "allure-commandline": "^2.34.0",
+        "@shelex/cypress-allure-plugin": "^2.40.0",
+        "eslint": "^8.52.0",
+        "@typescript-eslint/eslint-plugin": "^5.62.0",
+        "@typescript-eslint/parser": "^5.62.0",
+        "eslint-config-prettier": "^9.1.0",
+        "eslint-plugin-cypress": "^2.15.1",
+        "eslint-plugin-prettier": "^5.2.1",
+        "prettier": "^3.4.0"
+    },
+    "scripts": {
+        "lint": "eslint . --ext .ts,.js",
+        "lint:fix": "eslint . --ext .ts,.js --fix",
+        "cy:open": "cypress open",
+        "cy:run": "cypress run",
+        "cy:run:chrome:headed": "cypress run --browser chrome --headed",
+        "allure:generate": "allure generate ./reports/allure-results -o ./reports/allure-report --clean",
+        "allure:open": "allure open ./reports/allure-report"
+    }
+}
