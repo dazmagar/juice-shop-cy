@@ -31,6 +31,7 @@
         ]
     },
     "include": [
-        "./**/*.ts"
+        "./**/*.ts",
+        "cypress/support/hooks.ts"
     ]
 }

@@ -1,5 +1,5 @@
 import './commands';
-import './hooks';
+import './hooks.ts';
 import '@shelex/cypress-allure-plugin';
 
 declare global {
